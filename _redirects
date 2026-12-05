@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects. Intentionally empty.
+# Clean URLs resolve natively from slug/index.html, so no rewrite rules are needed.
